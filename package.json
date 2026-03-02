@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.1"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  },
+  "name": "project-bfl",
+  "version": "1.0.0",
+  "description": "",
+  "main": "tailwind.config.js",
+  "scripts": {
+
+    "test": "echo \"Error: no test specified\" && exit 1", 
+    "tailwind":"npx tailwindcss -i ./src/input.css -o ./publicfolder/output.css --watch"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
